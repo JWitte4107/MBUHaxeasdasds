@@ -1,0 +1,95 @@
+
+<!DOCTYPE>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>Marble Blast Ultra Haxe Port</title>
+	<link rel="shortcut icon" href="/data/icon.png" id="favicon">
+	<link rel="manifest" href="/data/manifest.json">
+    <meta name="description"
+        content="A web port of Marble Blast Ultra written in Haxe with nearly identical physics: Play Marble Blast online right in your browser or on your mobile device.">
+    <meta name="keywords"
+        content="marble, blast, gold, platinum, ultra, marbleblast, marbleblastgold, marbleblastplatinum, mbg, mbp, mbu, garagegames, torque, web, webport, port, online, haxe, heaps">
+    <meta name="author" content="RandomityGuy">
+    <meta property="og:title" content="Marble Blast Haxe">
+    <meta property="og:type" content="website">
+    <meta property="og:description"
+        content="A web port of Marble Blast Ultra written in Haxe with nearly identical physics: Play Marble Blast online right in your browser or on your mobile device.">
+    <meta property="og:image" content="https://marbleblastultra.randomityguy.me/data/icon.png">
+    <link rel="shortcut icon" href="./data/icon.png" id="favicon">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <link rel="manifest" href="/data/manifest.json">
+    <script async src="https://analytics.randomityguy.me/script.js" data-website-id="359e2bfd-5152-4284-969f-c9f5b56fcb76"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+        }
+
+        canvas#webgl {
+            width: 100%;
+            height: 100%;
+        }
+
+        #pointercontainer {
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        #fullscreen-enforcer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 69420;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: 'Marker Felt';
+            font-size: 24px;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        #enter-fullscreen {
+            position: absolute;
+            display: block;
+            left: 0px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 5;
+            width: 50px;
+            padding: 5px;
+            background: #00000031;
+            border-bottom-right-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+
+        .hidden {
+            display: none !important;
+            pointer-events: none !important;
+        }
+    </style>
+    <canvas id="webgl"></canvas>
+</head>
+
+<body>
+    <div id="fullscreen-enforcer" class="hidden">
+        Tap to enter fullscreen<br><span style="opacity: 0.5; font-size: 18px;">(recommended for touch devices)</span>
+    </div>
+    <div id="enter-fullscreen" class="hidden"></div>
+    <div id="pointercontainer" tabindex="0"></div>
+    <script type="text/javascript" src="marblegame.min.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"f142fc9816e44241983f109f3cfff82b","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+</html>
